@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.mctierengine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "mixins.mctier_engine.refmap.json",
+  "mixins": [
+    "RestaurantWindowMixin",
+    "RestaurantTooltipMixin",
+    "RestaurantResourceTooltipMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

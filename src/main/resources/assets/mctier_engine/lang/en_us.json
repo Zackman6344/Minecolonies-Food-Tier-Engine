@@ -1,0 +1,13 @@
+{
+  "itemGroup.minecoloniespamsharvestcraft2foodextendedfoodtiered": "Example Mod Tab",
+  "block.minecoloniespamsharvestcraft2foodextendedfoodtiered.example_block": "Example Block",
+  "item.minecoloniespamsharvestcraft2foodextendedfoodtiered.example_item": "Example Item",
+
+  "minecoloniespamsharvestcraft2foodextendedfoodtiered.configuration.title": "Minecolonies - Pam's Harvestcraft 2 Food Extended Food Tiered Configs",
+  "minecoloniespamsharvestcraft2foodextendedfoodtiered.configuration.section.minecoloniespamsharvestcraft2foodextendedfoodtiered.common.toml": "Minecolonies - Pam's Harvestcraft 2 Food Extended Food Tiered Configs",
+  "minecoloniespamsharvestcraft2foodextendedfoodtiered.configuration.section.minecoloniespamsharvestcraft2foodextendedfoodtiered.common.toml.title": "Minecolonies - Pam's Harvestcraft 2 Food Extended Food Tiered Configs",
+  "minecoloniespamsharvestcraft2foodextendedfoodtiered.configuration.items": "Item List",
+  "minecoloniespamsharvestcraft2foodextendedfoodtiered.configuration.logDirtBlock": "Log Dirt Block",
+  "minecoloniespamsharvestcraft2foodextendedfoodtiered.configuration.magicNumberIntroduction": "Magic Number Text",
+  "minecoloniespamsharvestcraft2foodextendedfoodtiered.configuration.magicNumber": "Magic Number"
+}

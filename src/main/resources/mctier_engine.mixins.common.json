@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.mctierengine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "mixins.mctier_engine.refmap.json",
+  "mixins": [
+    "FoodUtilsMixin",
+    "CitizenFoodHandlerMixin",
+    "RestaurantMenuModuleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

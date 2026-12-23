@@ -1,0 +1,37 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+runs
+run-data
+
+repo
+
+# logs
+logs
+*.log
+
+# settings and leftovers that belong to one PC
+.env
+local.properties
+Thumbs.db
+desktop.ini
+.DS_Store

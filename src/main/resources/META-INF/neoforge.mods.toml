@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="mctier_engine"
+version="1.0.0"
+displayName="MineColonies Food Tier Engine"
+authors="Zackman634"
+description='''Engine mod that adds tiered food support to MineColonies. Install separate tier compat mods to add foods.'''
+
+[[dependencies.mctier_engine]]
+modId="neoforge"
+type="required"
+versionRange="[21,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mctier_engine]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mctier_engine]]
+modId="minecolonies"
+type="required"
+versionRange="[1.0,)"
+ordering="AFTER"
+side="BOTH"
+
+# ... existing dependencies ...
+
+[[mixins]]
+config="mctier_engine.mixins.common.json"
+
+[[mixins]]
+config="mctier_engine.mixins.client.json"
