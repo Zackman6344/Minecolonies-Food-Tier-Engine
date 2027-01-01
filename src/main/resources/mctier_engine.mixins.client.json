@@ -6,8 +6,7 @@
   "refmap": "mixins.mctier_engine.refmap.json",
   "mixins": [
     "RestaurantWindowMixin",
-    "RestaurantTooltipMixin",
-    "RestaurantResourceTooltipMixin"
+    "RestaurantTooltipMixin"
   ],
   "injectors": {
     "defaultRequire": 1
